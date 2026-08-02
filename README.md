@@ -71,7 +71,6 @@ git clone https://github.com/felipefzm/fitmais-notification-service.git
 ## Pré-requisitos
 
 - Docker
-- Docker Compose
 - Git
 
 ## Configuração
@@ -112,7 +111,6 @@ O Docker irá subir automaticamente:
 - RabbitMQ
 - MySQL
 - Docker
-- Docker Compose
 - Flyway
 
 ---
